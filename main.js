@@ -373,6 +373,15 @@
       catch { cart = []; }
       renderCart();
     });
+    if(window.FTC_OFFERS)window.FTC_OFFERS.mount(data,offer=>{
+      if(offer.targetType==='product'){showProduct(Number(offer.target));return;}
+      if(offer.targetType==='category'){
+        resetSearch();activeCategory=offer.target;productPage=1;
+        document.querySelectorAll('[data-category]').forEach(button=>{const active=button.dataset.category===activeCategory;button.classList.toggle('active',active);button.setAttribute('aria-pressed',String(active));});
+        renderProducts();byId('products')?.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});
+        byId('productSearch')?.focus({preventScroll:true});
+      }
+    });
     renderProducts(); renderCart();
   }
   return { normalizeDigits, normalizePhone, normalizeText, normalizeCart, filterProducts, cartTotal, buildQuoteMessage, buildPrintableQuote, articleUrl, escapeHtml, start };
