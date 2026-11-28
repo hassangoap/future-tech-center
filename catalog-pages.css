@@ -1,0 +1,56 @@
+/* Static catalog pages remain readable and usable without JavaScript. */
+.catalog-header{border-bottom:1px solid var(--line);background:#fff}
+.catalog-nav{min-height:95px;display:flex;align-items:center;justify-content:space-between;gap:30px;padding-block:14px}
+.catalog-page .brand{min-width:0}.catalog-page .brand strong{white-space:normal;overflow-wrap:anywhere}
+.catalog-nav nav{display:flex;gap:24px;flex-wrap:wrap;font-size:13px;font-weight:650}
+.catalog-nav nav a:hover,.catalog-crumbs a:hover{color:var(--blue);text-decoration:underline}
+.catalog-main{padding-block:28px 70px;min-height:65vh}
+.catalog-crumbs{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:11px;color:var(--muted);margin-bottom:35px;overflow-wrap:anywhere}
+.catalog-crumbs [aria-current]{color:var(--ink)}
+.catalog-intro{max-width:850px;margin-bottom:35px}
+.catalog-intro h1{font-size:clamp(28px,3.1vw,43px);line-height:1.65;letter-spacing:-.7px;margin-bottom:12px;overflow-wrap:anywhere}
+.catalog-intro>p{color:var(--muted);font-size:14px;line-height:2.1}.catalog-intro>.text-button{margin-top:10px}
+.catalog-category-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.catalog-category-card{display:flex;flex-direction:column;padding:18px 22px 22px;border:1px solid var(--line);border-radius:14px;background:#fff;min-width:0;transition:border-color .2s,box-shadow .2s}
+.catalog-category-card:hover{border-color:#82b7f0;box-shadow:var(--shadow)}
+.catalog-category-card>div{height:180px;margin-bottom:18px;background:#f5f8fc;border-radius:9px;display:grid;place-items:center;padding:12px}
+.catalog-category-card img{width:100%;height:155px;object-fit:contain}
+.catalog-category-card>span{font-size:11px;color:var(--blue)}
+.catalog-category-card h2{font-size:19px;margin:5px 0 9px;overflow-wrap:anywhere}
+.catalog-category-card>p{font-size:12px;color:var(--muted);line-height:1.95;margin-bottom:20px}
+.catalog-category-card>strong{margin-top:auto;color:var(--blue);font-size:12px}
+.catalog-cards .product-info h3{overflow-wrap:anywhere}.catalog-cards .product-info h3 a:hover{color:var(--blue);text-decoration:underline;text-underline-offset:4px}
+.catalog-cards .product-description{-webkit-line-clamp:4;min-height:0}
+.catalog-cards .product-bottom{margin-top:auto;padding-top:22px;flex-wrap:wrap}
+.catalog-product{display:grid;grid-template-columns:1fr 1.05fr;gap:60px;align-items:start}
+.catalog-product-image{padding:25px;background:#f4f8fc;border:1px solid var(--line);border-radius:17px;min-width:0}
+.catalog-product-image>img{height:360px;width:100%;object-fit:contain;mix-blend-mode:multiply}
+.catalog-product-image>p{font-size:11px;color:var(--muted);text-align:center;margin-top:15px}
+.catalog-product-copy{min-width:0}.catalog-product-copy h1{font-size:clamp(25px,2.4vw,36px);line-height:1.7;margin-bottom:16px;overflow-wrap:anywhere}
+.catalog-full-description{color:var(--muted);font-size:14px;line-height:2.1;white-space:pre-line;overflow-wrap:anywhere}
+.catalog-specs{margin:24px 0;padding:0;border-block:1px solid var(--line)}
+.catalog-specs>div{display:flex;justify-content:space-between;gap:20px;padding:9px 0;font-size:12px}
+.catalog-specs dt{color:var(--muted);flex-shrink:0}.catalog-specs dd{margin:0;text-align:end;overflow-wrap:anywhere;min-width:0}
+.catalog-price{font-size:28px;font-weight:750;line-height:1.6}.catalog-price small{font-size:13px;font-weight:500}
+.catalog-price-note{font-size:11px;color:var(--muted);margin:8px 0 22px;line-height:1.95}
+.catalog-product-actions{display:flex;flex-direction:column;gap:11px;align-items:stretch}.catalog-product-actions .button{font-size:12px}
+.catalog-note{margin-top:38px;padding:24px 28px;border:1px solid #cfe1f4;border-radius:12px;background:#f1f7fe}
+.catalog-note h2{font-size:18px;margin-bottom:8px}.catalog-note p{font-size:12px;color:var(--muted);line-height:2}
+.catalog-related{margin-top:48px}.catalog-related>h2{font-size:25px;margin-bottom:25px}
+.catalog-footer{background:var(--navy);color:#d3e1ee;padding-block:35px;font-size:12px}
+.catalog-footer>.container{display:flex;justify-content:space-between;gap:35px}.catalog-footer strong{color:#fff;font-size:16px}
+.catalog-footer p{margin:5px 0}.catalog-footer>.container>div:last-child{display:flex;flex-direction:column;gap:9px}
+@media(max-width:900px){.catalog-category-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.catalog-product{gap:30px}.catalog-product-image>img{height:290px}}
+@media(max-width:600px){
+ .catalog-nav{gap:18px;flex-wrap:wrap;min-height:115px}.catalog-nav .brand strong{font-size:16px}.catalog-nav .brand small{font-size:8px}.catalog-nav nav{gap:18px;font-size:11px;justify-content:space-between;width:100%}
+ .catalog-main{padding-top:20px}.catalog-crumbs{font-size:10px;margin-bottom:25px;gap:6px}
+ .catalog-intro{margin-bottom:27px}.catalog-intro>p{font-size:12px}.catalog-category-grid{grid-template-columns:1fr;gap:16px}
+ .catalog-category-card{padding:16px 20px 20px}.catalog-category-card>div{height:150px}.catalog-category-card img{height:130px}
+ .catalog-cards{grid-template-columns:1fr;gap:18px}.catalog-cards .product-info{padding:18px 20px}.catalog-cards .product-info h3{font-size:17px;min-height:0}.catalog-cards .product-description{font-size:12px}.catalog-cards .product-image-button>img{height:175px}.catalog-cards .product-bottom{flex-direction:row;align-items:center;gap:15px}.catalog-cards .product-add{padding:10px 13px}
+ .catalog-product{grid-template-columns:1fr;gap:24px}.catalog-product-image{padding:18px}.catalog-product-image>img{height:230px}.catalog-full-description{font-size:13px}
+ .catalog-specs>div{font-size:11px;gap:15px}.catalog-price{font-size:25px}.catalog-note{padding:20px;margin-top:28px}.catalog-note h2{font-size:17px}.catalog-note p{font-size:11px}
+ .catalog-footer>.container{flex-direction:column;gap:22px}
+}
+
+/* Native catalog entry point */
+.catalog-discovery:empty{display:none}.catalog-discovery{display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap;margin-bottom:17px;font-size:12px;color:var(--muted)}.catalog-discovery .text-button{font-size:12px}.product-info h3 a:hover{color:var(--blue);text-decoration:underline;text-underline-offset:4px}@media(max-width:600px){.catalog-discovery{font-size:11px;gap:3px}.catalog-discovery .text-button{font-size:11px}}
